@@ -103,3 +103,9 @@ See `CONTRIBUTING.md`.
 ## Acknowledgments
 
 See `ACKNOWLEDGMENTS.md`.
+
+## Official morphology comparator (2026-12-17)
+
+Euclid Collaboration, *Euclid Quick Data Release (Q1). Exploring galaxy morphology across cosmic time through Sersic fits*, [arXiv:2503.15309](https://arxiv.org/abs/2503.15309), already compares VIS and combined NISP structural parameters and examines magnitude- and Sersic-index-dependent ratios. The repository's cross-band comparison is therefore an external catalogue audit, not an unexplored method. The [Q1 visual morphology catalogue](https://arxiv.org/abs/2503.15310) supplies a distinct visual-classification comparison, subject to matching and selection. For follow-up, stratify by magnitude, size relative to PSF, redshift, and quality; report field-clustered uncertainty and practical effect sizes rather than just a small p-value. An unavailable two-component fit is a release-coverage observation, not evidence for absent bulges.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
